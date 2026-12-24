@@ -2,6 +2,7 @@
 
 A production-style 3-tier web application automated with **Terraform (IaC)**, **GitHub Actions CI/CD**, **Azure App Service**, **Azure SQL Database**, **Azure Key Vault**, and **Azure Monitor**.
 
+> **Live UI Preview (Vercel):** [https://azure-3tier-terraform-devops.vercel.app](https://azure-3tier-terraform-devops.vercel.app)
 > *(Azure resources are provisioned via Terraform and destroyed after demo/testing to optimize cloud cost; full Azure deployment is documented below.)*
 
 ## Architecture Diagram
